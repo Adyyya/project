@@ -1,0 +1,149 @@
+/* ===== HEADER CONTAINER ===== */
+.header-container {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: linear-gradient(90deg, #1565c0, #1e88e5); /* blue gradient */
+  padding: 10px 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* ===== MAIN HEADER ===== */
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1550px;
+  margin: auto;
+}
+
+/* ===== LEFT SIDE (LOGO + BRAND) ===== */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: white;
+  padding: 5px;
+}
+
+.brand-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 1px;
+}
+
+/* ===== SEARCH BAR ===== */
+/* ===== SEARCH BAR ===== */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 25px;
+  padding: 2px 10px;
+  width: 280px;   /* default width */
+  height: 40px;
+  position: relative;
+  transition: width 0.3s ease; /* smooth expand */
+}
+
+/* expand on focus */
+.search-bar:focus-within {
+  width: 400px;   /* expands when typing */
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 25px;
+  background: transparent;
+  color: #333;
+}
+
+.search-input::placeholder {
+  color: #888;
+}
+
+.search-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* ===== NAVIGATION LINKS ===== */
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-link {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.header-link:hover {
+  color: #ffeb3b;
+}
+
+.cart-icon {
+  font-size: 18px;
+}
+
+/* ===== SEARCH RESULTS DROPDOWN ===== */
+.search-results {
+  position: absolute;
+  top: 100%; /* directly under search bar */
+  left: 0;
+  right: 0;
+  background: white;
+  color: black;
+  max-height: 200px;
+  overflow-y: auto;
+  margin-top: 5px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.25);
+  z-index: 2000;
+}
+
+.search-results ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.search-results li {
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.search-results li:hover {
+  background: #f0f8ff;
+}
+
+.no-results {
+  text-align: center;
+  padding: 10px;
+  color: gray;
+  font-size: 14px;
+}

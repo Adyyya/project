@@ -1,0 +1,136 @@
+
+.profile-back-btn {
+  position: absolute;
+  top: 32px;
+  left: 32px;
+  background: none;
+  border: none;
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  padding: 0;
+}
+.profile-full-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(72, 188, 255, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.profile-back-btn:focus {
+  outline: none;
+}
+
+.profile-back-arrow {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: bold;
+  line-height: 1;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.profile-menu-card {
+  background: #2195f3;
+  border-radius: 32px;
+  box-shadow: 0 4px 32px rgba(44,62,80,0.12);
+  width: 340px;
+  max-height: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 0 22px 0;
+  color: #fff;
+  position: relative;
+}
+
+.profile-menu-avatar {
+  width: 90px;
+  height: 90px;
+  background: #1e88e5;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 12px #1976d2;
+}
+
+.profile-menu-welcome {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 32px;
+  letter-spacing: 0.5px;
+}
+
+.profile-menu-welcome span {
+  font-weight: 700;
+  color: #fff;
+}
+
+.profile-menu-list {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.profile-menu-item {
+  display: flex;
+  align-items: center;
+  font-size: 1.08rem;
+  gap: 12px;
+  padding: 8px 0 8px 8px;
+  border-radius: 8px;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+
+.profile-menu-item:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+.profile-menu-icon {
+  font-size: 1.2rem;
+}
+
+.profile-menu-divider {
+  width: 70%;
+  height: 2px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 2px;
+  margin: 18px 0 18px 0;
+}
+
+.profile-menu-logout {
+  width: 80%;
+  padding: 12px 0;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.08rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: auto;
+  box-shadow: 0 2px 8px #1565c0;
+  transition: background 0.2s;
+}
+
+.profile-menu-logout:hover {
+  background: #1565c0;
+}
